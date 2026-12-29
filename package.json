@@ -1,0 +1,15 @@
+{
+  "name": "nextjs-use-cache-repros",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro:update-tags": "node repro-1-update-tags-math-round.mjs",
+    "repro:tiered-reconcile": "node repro-2-tiered-reconcile-clobber.mjs",
+    "repro:concurrent-set": "node repro-3-default-concurrent-set-race.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
